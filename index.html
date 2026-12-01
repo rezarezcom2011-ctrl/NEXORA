@@ -1,0 +1,281 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NEXORA VPN | تعرفه‌ها</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    background: #080b14;
+    color: #fff;
+    min-height: 100vh;
+}
+
+header {
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ffffff12;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+    color: #00e5ff;
+    letter-spacing: 2px;
+}
+
+header a {
+    color: #aaa;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 20px 50px;
+}
+
+.hero h1 {
+    font-size: clamp(30px, 6vw, 55px);
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #00e5ff;
+}
+
+.hero p {
+    color: #999;
+    font-size: 16px;
+    line-height: 2;
+}
+
+.status {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 8px 18px;
+    border: 1px solid #00e5ff44;
+    border-radius: 30px;
+    color: #00e5ff;
+    font-size: 13px;
+}
+
+.plans {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+.card {
+    background: linear-gradient(145deg, #121827, #0c101b);
+    border: 1px solid #ffffff12;
+    border-radius: 20px;
+    padding: 30px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #00e5ff;
+    box-shadow: 0 0 30px #00e5ff12;
+}
+
+.card h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.card .desc {
+    color: #888;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.price {
+    font-size: 28px;
+    font-weight: 800;
+    color: #00e5ff;
+    margin-bottom: 5px;
+}
+
+.price small {
+    font-size: 13px;
+    color: #888;
+}
+
+.features {
+    list-style: none;
+    margin: 25px 0;
+    color: #bbb;
+    line-height: 2.8;
+    font-size: 14px;
+}
+
+.features li::before {
+    content: "✓ ";
+    color: #00e5ff;
+}
+
+.buy {
+    display: block;
+    text-align: center;
+    background: #00e5ff;
+    color: #080b14;
+    padding: 13px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 800;
+    transition: 0.2s;
+}
+
+.buy:hover {
+    background: #fff;
+    box-shadow: 0 0 20px #00e5ff55;
+}
+
+.telegram {
+    text-align: center;
+    margin: 70px 20px;
+    padding: 40px 20px;
+    background: #101725;
+    border-radius: 20px;
+}
+
+.telegram h2 {
+    margin-bottom: 15px;
+}
+
+.telegram p {
+    color: #999;
+    margin-bottom: 25px;
+    line-height: 2;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #555;
+    border-top: 1px solid #ffffff10;
+    font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">NEXORA</div>
+    <a href="#plans">تعرفه‌ها</a>
+</header>
+
+<section class="hero">
+    <h1>اتصال به دنیای <span>آزاد</span></h1>
+    <p>
+        تعرفه‌های سرویس‌های VPN<br>
+        انتخاب سرویس مناسب با نیاز شما
+    </p>
+    <div class="status">● سرویس‌های اشتراکی</div>
+</section>
+
+<section class="plans" id="plans">
+
+    <div class="card">
+        <h2>VPN Basic</h2>
+        <p class="desc">مناسب استفاده روزمره</p>
+
+        <div class="price">
+            ۱۵۰,۰۰۰
+            <small>تومان / ماه</small>
+        </div>
+
+        <ul class="features">
+            <li>اشتراک یک‌ماهه</li>
+            <li>پشتیبانی تلگرام</li>
+            <li>تحویل پس از خرید</li>
+        </ul>
+
+        <a class="buy" href="https://t.me/YOUR_CHANNEL">
+            خرید اشتراک
+        </a>
+    </div>
+
+    <div class="card">
+        <h2>VPN Premium</h2>
+        <p class="desc">مناسب استفاده بیشتر</p>
+
+        <div class="price">
+            ۳۵۰,۰۰۰
+            <small>تومان / سه ماه</small>
+        </div>
+
+        <ul class="features">
+            <li>اشتراک سه‌ماهه</li>
+            <li>پشتیبانی تلگرام</li>
+            <li>تحویل پس از خرید</li>
+        </ul>
+
+        <a class="buy" href="https://t.me/YOUR_CHANNEL">
+            خرید اشتراک
+        </a>
+    </div>
+
+    <div class="card">
+        <h2>VPN Ultimate</h2>
+        <p class="desc">اشتراک بلندمدت</p>
+
+        <div class="price">
+            ۶۰۰,۰۰۰
+            <small>تومان / شش ماه</small>
+        </div>
+
+        <ul class="features">
+            <li>اشتراک شش‌ماهه</li>
+            <li>پشتیبانی تلگرام</li>
+            <li>تحویل پس از خرید</li>
+        </ul>
+
+        <a class="buy" href="https://t.me/YOUR_CHANNEL">
+            خرید اشتراک
+        </a>
+    </div>
+
+</section>
+
+<section class="telegram">
+    <h2>کانال رسمی NEXORA</h2>
+    <p>
+        اطلاع از تعرفه‌های جدید، تخفیف‌ها و وضعیت سرویس‌ها
+    </p>
+
+    <a class="buy"
+       href="https://t.me/YOUR_CHANNEL"
+       style="max-width:250px;margin:auto;">
+        ورود به کانال تلگرام
+    </a>
+</section>
+
+<footer>
+    © 2026 NEXORA VPN — All Rights Reserved
+</footer>
+
+</body>
+      </html>
+      
